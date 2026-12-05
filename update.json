@@ -2,7 +2,7 @@
     "latest": {
         "version": "0.2",
         "release_date": "2026-12-05",
-        "mandatory": false,
+        "mandatory": true,
         "download_url": "INSERISCI_QUI_IL_LINK_ALLA_EXE",
         "changes": [
             "Test sistema aggiornamenti",
