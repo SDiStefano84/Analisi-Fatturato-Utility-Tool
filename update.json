@@ -1,0 +1,47 @@
+{
+    "latest": {
+        "version": "0.1",
+        "release_date": "2026-12-05",
+        "mandatory": false,
+        "download_url": "INSERISCI_QUI_IL_LINK_ALLA_EXE",
+        "changes": [
+            "Creazione dashboard iniziale del tool",
+            "Introduzione gestione versioni applicazione",
+            "Implementato sistema di controllo aggiornamenti",
+            "Aggiunta sezione Trasporto",
+            "Implementata importazione file ZIP provenienti da EDL+",
+            "Filtro automatico componenti Trasporto Eur/kWh da CSV EDL+",
+            "Aggregazione automatica quantità per mese/anno",
+            "Gestione conguagli positivi e negativi EDL+",
+            "Identificazione ultima Data Emissione per mese",
+            "Identificazione ultima Data Inserimento per mese",
+            "Anteprima risultati direttamente nel browser",
+            "Esportazione risultati in formato Excel",
+            "Implementata importazione file ZIP provenienti da ADT",
+            "Estrazione automatica dati da PDF ADT",
+            "Riconoscimento righe Trasporto euro/kWh",
+            "Riconoscimento righe Trasporto euro/kW",
+            "Calcolo quantità aggregate per mese/anno",
+            "Visualizzazione kW nella preview ADT",
+            "Utilizzo della stessa preview per EDL+ e ADT",
+            "Ordinamento periodi in ordine decrescente",
+            "Formattazione italiana delle date",
+            "Miglioramento interfaccia grafica delle card",
+            "Introduzione pulsanti di accesso rapido ai moduli"
+        ]
+    },
+
+    "history": [
+
+        {
+            "version": "0.1",
+            "release_date": "2026-12-05",
+            "mandatory": false,
+            "download_url": "INSERISCI_QUI_IL_LINK_ALLA_EXE",
+            "changes": [
+                "Prima release pubblica"
+            ]
+        }
+
+    ]
+}
