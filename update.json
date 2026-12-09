@@ -1,59 +1,82 @@
 {
-    "latest": {
-        "version": "0.2",
-        "release_date": "2026-12-07",
-        "mandatory": true,
-        "download_url": "https://myoffice.accenture.com/:u:/g/personal/salvatore_di_stefano_accenture_com/IQA1HWhZ16AVS67x5tj_RUpmAbhNJS9h0M-UBPdX9f9iRvM?e=RygEft",
-        "changes": [
-            "Nuova release 0.2",
-            "Nuovo modulo Ricerca Curve Mancanti",
-            "Calcolo automatico giorni mancanti per competenza",
-            "Identificazione intervalli di date mancanti",
-            "Esportazione Excel intervalli mancanti",
-            "Compilazione automatica campi Competenza, Da, A e Data Modifica",
-            "Nuovo modulo Commenti Operativi",
-            "Gestione commenti tramite file comments.json esterno",
-            "Ricerca rapida commenti",
-            "Raggruppamento per tipologia ATTIVITA e DISTRIBUTORE",
-            "Generazione automatica commenti BOS",
-            "Funzione copia commento completo",
-            "Funzione copia solo testo commento",
-    },
-
-    "history": [
-
-        {
-            "version": "0.1",
-            "release_date": "2026-12-05",
-            "mandatory": false,
-            "download_url": "",
-            "changes": [
-                "!!RELEASE UFFICIALE!!",
-                "Creazione dashboard iniziale del tool",
-                "Introduzione gestione versioni applicazione",
-                "Implementato sistema di controllo aggiornamenti",
-                "Aggiunta sezione Trasporto",
-                "Implementata importazione file ZIP provenienti da EDL+",
-                "Filtro automatico componenti Trasporto Eur/kWh da CSV EDL+",
-                "Aggregazione automatica quantità per mese/anno",
-                "Gestione conguagli positivi e negativi EDL+",
-                "Identificazione ultima Data Emissione per mese",
-                "Identificazione ultima Data Inserimento per mese",
-                "Anteprima risultati direttamente nel browser",
-                "Esportazione risultati in formato Excel",
-                "Implementata importazione file ZIP provenienti da ADT",
-                "Estrazione automatica dati da PDF ADT",
-                "Riconoscimento righe Trasporto euro/kWh",
-                "Riconoscimento righe Trasporto euro/kW",
-                "Calcolo quantità aggregate per mese/anno",
-                "Visualizzazione kW nella preview ADT",
-                "Utilizzo della stessa preview per EDL+ e ADT",
-                "Ordinamento periodi in ordine decrescente",
-                "Formattazione italiana delle date",
-                "Miglioramento interfaccia grafica delle card",
-                "Introduzione pulsanti di accesso rapido ai moduli"
-            ]
-        }
-
+  "latest": {
+    "version": "0.3",
+    "release_date": "2026-12-09",
+    "mandatory": true,
+    "download_url": "INSERISCI_LINK_EXE_VERSIONE_0.3",
+    "changes": [
+      "Nuova release 0.3",
+      "Nuovo modulo Risorse Operative per centralizzare portali, SharePoint e strumenti utili",
+      "Gestione delle risorse tramite data/resources.json, senza modificare il codice",
+      "Ricerca istantanea delle risorse per titolo, descrizione e categoria",
+      "Filtri dinamici per categoria: SHAREPOINT, TRASPORTO e STRUMENTI",
+      "Visualizzazione delle risorse in card responsive, massimo due per riga",
+      "Apertura dei collegamenti nel browser predefinito da PyWebView",
+      "Pulsante dedicato ai collegamenti di download",
+      "Copia rapida degli URL negli appunti",
+      "Contatore di utilizzo delle Risorse Operative",
+      "Migliorata la visualizzazione dei giorni mancanti: messaggio singolare per un solo giorno",
+      "Aggiunta compilazione automatica PIVA_Distributore per POD con prefisso IT001E nell'export Curve Mancanti"
     ]
+  },
+  "history": [
+    {
+      "version": "0.2",
+      "release_date": "2026-12-07",
+      "mandatory": true,
+      "download_url": "",
+      "changes": [
+        "Nuova release 0.2",
+        "Nuovo modulo Ricerca Curve Mancanti",
+        "Calcolo automatico giorni mancanti per competenza",
+        "Identificazione intervalli di date mancanti",
+        "Esportazione Excel intervalli mancanti",
+        "Compilazione automatica campi Competenza, Da, A e Data Modifica",
+        "Nuovo modulo Commenti Operativi",
+        "Gestione commenti tramite file comments.json esterno",
+        "Ricerca rapida commenti",
+        "Raggruppamento per tipologia ATTIVITA e DISTRIBUTORE",
+        "Generazione automatica commenti BOS per ATTIVITA",
+        "Gestione delle note iniziali con hashtag nei commenti ATTIVITA",
+        "Commenti DISTRIBUTORE senza prefisso BOS",
+        "Funzione copia commento completo",
+        "Funzione copia solo testo commento",
+        "Ordinamento alfabetico dei commenti per categoria e titoli in maiuscolo",
+        "Migrazione dell'interfaccia desktop a PyWebView",
+        "Logging applicativo e gestione esportazioni Excel"
+      ]
+    },
+    {
+      "version": "0.1",
+      "release_date": "2026-12-05",
+      "mandatory": false,
+      "download_url": "",
+      "changes": [
+        "!!RELEASE UFFICIALE!!",
+        "Creazione dashboard iniziale del tool",
+        "Introduzione gestione versioni applicazione",
+        "Implementato sistema di controllo aggiornamenti",
+        "Aggiunta sezione Trasporto",
+        "Implementata importazione file ZIP provenienti da EDL+",
+        "Filtro automatico componenti Trasporto Eur/kWh da CSV EDL+",
+        "Aggregazione automatica quantità per mese/anno",
+        "Gestione conguagli positivi e negativi EDL+",
+        "Identificazione ultima Data Emissione per mese",
+        "Identificazione ultima Data Inserimento per mese",
+        "Anteprima risultati direttamente nel browser",
+        "Esportazione risultati in formato Excel",
+        "Implementata importazione file ZIP provenienti da ADT",
+        "Estrazione automatica dati da PDF ADT",
+        "Riconoscimento righe Trasporto euro/kWh",
+        "Riconoscimento righe Trasporto euro/kW",
+        "Calcolo quantità aggregate per mese/anno",
+        "Visualizzazione kW nella preview ADT",
+        "Utilizzo della stessa preview per EDL+ e ADT",
+        "Ordinamento periodi in ordine decrescente",
+        "Formattazione italiana delle date",
+        "Miglioramento interfaccia grafica delle card",
+        "Introduzione pulsanti di accesso rapido ai moduli"
+      ]
+    }
+  ]
 }
