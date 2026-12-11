@@ -1,27 +1,45 @@
 {
   "latest": {
-    "version": "0.4",
+    "version": "0.5",
     "release_date": "2026-12-11",
-    "mandatory": true,
-    "download_url": "https://myoffice.accenture.com/:f:/g/personal/salvatore_di_stefano_accenture_com/IgDARHjgaOLiTKaCjLnnk8d6ASh2170IognSalFRUtcCSKA?e=nX3glj",
+    "mandatory": false,
+    "download_url": "https://myoffice.accenture.com/:u:/g/personal/salvatore_di_stefano_accenture_com/IQBBhvOd29ksRIYpjJ4XbfqNATYD7DmnW9evllkmArrZHKA?e=mg6gQd",
     "changes": [
-      "Nuova release 0.4",
-      "Introdotto sistema di temi grafici configurabili senza duplicare il CSS principale",
-      "Aggiunto themes.css con palette centralizzate tramite variabili CSS",
-      "Aggiunti i temi Napoli, Gray e Pink, oltre al tema Sorgenia",
-      "Selezione del tema dalle Impostazioni e salvataggio della preferenza personale",
-      "Adattamento progressivo di colori, card, pulsanti e Risorse Operative al tema selezionato",
-      "Welcome modal aggiornata con proposta automatica del nome ricavato dall'utente Windows e possibilità di correzione",
-      "Migliorata la gestione dello scorrimento delle pagine eliminando la scrollbar esterna duplicata",
-      "Corretto l'export Curve Mancanti: se manca un solo giorno, il campo 'a' resta vuoto"
+      "Nuova release 0.5",
+      "Introdotta la cronologia versioni consultabile dalle Impostazioni tramite finestra modale",
+      "Visualizzazione delle release in accordion, ordinate dalla più recente alla più vecchia",
+      "Visualizzazione dei changelog con badge per ultima release e versione installata",
+      "Riorganizzata la sezione Sistema con schede per versione, build, installazione e aggiornamenti",
+      "Aggiunti i percorsi locali di configurazione, Logs ed Exports nelle Impostazioni",
+      "Semplificata la sezione Commenti Operativi con un unico pulsante Copia commento",
+      "Migliorata la navigazione dei Commenti Operativi dopo la selezione di un commento",
+      "Aggiunta una nota informativa sulla formattazione dell’anteprima dei commenti",
+      "Generazione automatica del nome dell’eseguibile con suffisso della versione tramite PyInstaller"
     ]
   },
   "history": [
     {
+      "version": "0.4",
+      "release_date": "2026-12-11",
+      "mandatory": true,
+      "download_url": "",
+      "changes": [
+        "Nuova release 0.4",
+        "Introdotto sistema di temi grafici configurabili senza duplicare il CSS principale",
+        "Aggiunto themes.css con palette centralizzate tramite variabili CSS",
+        "Aggiunti i temi Napoli, Gray e Pink, oltre al tema Sorgenia",
+        "Selezione del tema dalle Impostazioni e salvataggio della preferenza personale",
+        "Adattamento progressivo di colori, card, pulsanti e Risorse Operative al tema selezionato",
+        "Welcome modal aggiornata con proposta automatica del nome ricavato dall'utente Windows e possibilità di correzione",
+        "Migliorata la gestione dello scorrimento delle pagine eliminando la scrollbar esterna duplicata",
+        "Corretto l'export Curve Mancanti: se manca un solo giorno, il campo 'a' resta vuoto"
+      ]
+    },
+    {
       "version": "0.3",
       "release_date": "2026-12-09",
       "mandatory": true,
-      "download_url": "",
+      "download_url": "https://myoffice.accenture.com/:u:/g/personal/salvatore_di_stefano_accenture_com/IQCwGaN7XzT7RI72m8DVBpIJASHCRWX3ztHhI6Me5JP6iTA?e=A93bPV",
       "changes": [
         "Nuova release 0.3",
         "Nuovo modulo Risorse Operative per centralizzare portali, SharePoint e strumenti utili",
